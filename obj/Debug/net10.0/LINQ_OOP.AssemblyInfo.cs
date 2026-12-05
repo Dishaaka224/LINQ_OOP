@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LINQ_OOP")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56e9002002a8132f19f64dd86ac8ee3103469452")]
 [assembly: System.Reflection.AssemblyProductAttribute("LINQ_OOP")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LINQ_OOP")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
